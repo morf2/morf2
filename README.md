@@ -1,16 +1,13 @@
-## Hi there 👋
+# morf2 · Веб-разработка
 
-<!--
-**morf2/morf2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Сайты для бизнеса и веб-приложения. Ниже — несколько проектов с разным масштабом: публичный сайт, интерфейс кейтеринга и платформа с CMS в разработке.
 
-Here are some ideas to get you started:
+| Проект | О чём работа | Материалы |
+| --- | --- | --- |
+| ABIZI / «Абизяна» | Сайт digital-команды: услуги, проекты и контакты. Next.js, React, TypeScript | [Сайт](https://abizi.ru/) · [Репозиторий](https://github.com/morf2/abizyana) |
+| Сайт кейтеринга | Меню, пакеты услуг, фотогалерея и контактный сценарий заказа. Next.js, React, TypeScript | [Репозиторий](https://github.com/morf2/uno-catering) |
+| Платформа двух НКО | Проект в разработке: Next.js, Payload CMS, PostgreSQL, модель контента и автоматические проверки | [Репозиторий](https://github.com/morf2/rubick) |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Небольшой пример вёрстки: [SVEAK](https://github.com/morf2/sveak-test) — тестовый проект на Pug, SCSS и JavaScript. [Демонстрация](https://morf2.github.io/sveak-test/).
+
+Для знакомства с командой и обсуждения проекта: [ABIZI](https://abizi.ru/).
